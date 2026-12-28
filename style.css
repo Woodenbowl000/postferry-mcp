@@ -1,0 +1,129 @@
+@import "tailwindcss";
+:root {
+  font:
+    15px "Segoe UI",
+    sans-serif;
+  --paper: white;
+  --bg: #f6f7fb;
+  --ink: #182138;
+  --line: #dfe3ec;
+  --quiet: #59647d;
+  --accent: #5651da;
+  --wash: #eeedff;
+}
+.dark {
+  color-scheme: dark;
+  --paper: #192033;
+  --bg: #101625;
+  --ink: #eef;
+  --line: #303952;
+  --quiet: #adb7d4;
+  --accent: #aaa5ff;
+  --wash: #333052;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+aside,
+article,
+dialog {
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+aside {
+  padding: 26px 18px;
+}
+button,
+a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  border-radius: 9px;
+  padding: 9px 13px;
+  font-weight: 550;
+  color: var(--quiet);
+}
+button:hover,
+a:hover,
+.selected {
+  background: var(--wash);
+  color: var(--accent);
+}
+.primary {
+  background: #554bd7;
+  color: white;
+  box-shadow: 0 2px 4px #30259325;
+}
+article,
+dialog {
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 2px 5px #152d6005;
+  overflow-wrap: anywhere;
+}
+dialog {
+  margin: auto;
+  color: var(--ink);
+  width: min(550px, 95vw);
+}
+dialog::backdrop {
+  background: #10132970;
+}
+h1 {
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+h2 {
+  font-size: 18px;
+  font-weight: 650;
+  margin-bottom: 14px;
+}
+small,
+label {
+  font-size: 13px;
+  color: var(--quiet);
+}
+input,
+textarea,
+select {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  padding: 10px;
+  margin: 5px 0 15px;
+  border-radius: 8px;
+  background: var(--paper);
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+}
+svg {
+  width: 18px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.tag {
+  background: var(--wash);
+  color: var(--accent);
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+img {
+  max-height: 280px;
+  border-radius: 10px;
+  margin: 10px auto;
+}
+pre {
+  white-space: pre-wrap;
+  font: inherit;
+  overflow-wrap: anywhere;
+}

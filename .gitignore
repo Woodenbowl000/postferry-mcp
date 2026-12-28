@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.db*
+*.sqlite*
+*.log
+*.pem
+*.key
+coverage/
+.open-social-mcp/
+*.tgz
